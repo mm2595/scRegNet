@@ -40,7 +40,6 @@ from src.io.stageA_loaders import (
     load_shard_manifest,
     load_norm_stats,
     create_stageA_dataset,
-    build_knn_graph,
     load_string_graph
 )
 
